@@ -1,0 +1,30 @@
+# مفاتيح وأسرار — متتحفظش أبداً في الريبو
+.env
+.env.*
+*.key
+*.pem
+secrets*
+tokens*
+
+# ملفات تقيلة مش محتاجينها في الريبو
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.m4a
+*.png
+*.jpg
+*.jpeg
+*.webm
+*.srt
+*.vtt
+__pycache__/
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db
+
+# مخرجات المشاريع
+projects/*/05_output/*
+!projects/*/05_output/.gitkeep
